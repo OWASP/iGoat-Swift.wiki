@@ -1,5 +1,5 @@
 If you've jailbroken iPhone and want to try out iGoat, follow below steps:
-1. Open Cydia
+Open Cydia
 <img src="https://github.com/swaroopsy/test/blob/master/assets/1.PNG" width="128" title="iGoat App"> <br> <br>
 2. Add source http://swiftigoat.yourepo.com/
 <img src="https://github.com/swaroopsy/test/blob/master/assets/2.PNG" width="128" title="iGoat App"> <br> <br>
